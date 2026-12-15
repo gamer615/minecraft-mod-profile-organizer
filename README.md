@@ -1,6 +1,6 @@
 # 🧩 minecraft-mod-profile-organizer - Organize Minecraft mods and profiles easily
 
-[![Download Minecraft Mod Profile Organizer](https://img.shields.io/badge/Download-Minecraft_Mod_Profile_Organizer-8a2be2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gamer615/minecraft-mod-profile-organizer)
+[![Download Minecraft Mod Profile Organizer](https://img.shields.io/badge/Download-Minecraft_Mod_Profile_Organizer-8a2be2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gamer615/minecraft-mod-profile-organizer/releases)
 
 Minecraft Mod Profile Organizer is a Windows companion project for Minecraft Java Edition. It focuses on mod lists, mod loader profiles, and organization. This README is written for everyday Windows users who want a clear path from the download page to a usable organizer without needing programming knowledge.
 
@@ -12,9 +12,9 @@ You do not need to write code, use a command prompt, or understand programming c
 
 ## 📥 Download and Setup
 
-[![Download Minecraft Mod Profile Organizer](https://img.shields.io/badge/Download-Open_Download_Page-ff9800?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gamer615/minecraft-mod-profile-organizer)
+[![Download Minecraft Mod Profile Organizer](https://img.shields.io/badge/Download-Open_Download_Page-ff9800?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gamer615/minecraft-mod-profile-organizer/releases)
 
-Visit this link to download the application: [minecraft-mod-profile-organizer download page](https://github.com/gamer615/minecraft-mod-profile-organizer).
+Visit this link to download the application: [minecraft-mod-profile-organizer download page](https://github.com/gamer615/minecraft-mod-profile-organizer/releases).
 
 Use that page as your main download source. Keep the page open until the download begins. When the download finishes, open the downloaded item and follow the prompts shown by the application. The download page is the recommended place to find the current packaged release and documentation.
 
@@ -70,7 +70,7 @@ If you are returning to the project later, start from the same download page so 
 
 ## 📚 Documentation and Release
 
-The repository includes documentation and a packaged release. Visit this link to download the application: [minecraft-mod-profile-organizer](https://github.com/gamer615/minecraft-mod-profile-organizer).
+The repository includes documentation and a packaged release. Visit this link to download the application: [minecraft-mod-profile-organizer](https://github.com/gamer615/minecraft-mod-profile-organizer/releases).
 
 The documentation is useful before and after download. Before download, it confirms where to start. After download, it helps you understand the project’s focus on mod lists, mod loader profiles, and organization. The packaged release is the part you use on your Windows computer. The documentation is the part you read for guidance.
 
